@@ -6,7 +6,7 @@ all-recursive: json-c-configure
 json-c-configure:
 	cd $(srcdir)/json-c && \
 	if [ ! -f Makefile ]; then \
-		./configure; \
+		./configure --enable-static --disable-shared; \
 	fi
 
 .PHONY: json-c-configure 
